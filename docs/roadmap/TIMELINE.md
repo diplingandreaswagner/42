@@ -168,8 +168,8 @@ Q1 2025                    Q2 2025                    Q3 2025                   
 
 | Version | Date | Changes |
 |---------|------|---------|
-| 1.0 | 2024-07-30 | Initial timeline created |
+| 1.0 | 2026-12-23 | Initial timeline created |
 
 ---
 
-*Last Updated: July 2024*
+*Last Updated: December 2026*

@@ -375,5 +375,5 @@ Major contributors may receive:
 
 ---
 
-*Last Updated: July 2024*
+*Last Updated: December 2026*
 *Need help? Open an issue or start a discussion!*

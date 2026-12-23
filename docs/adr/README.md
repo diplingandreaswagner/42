@@ -18,7 +18,7 @@ An ADR is a document that captures an important architectural decision made alon
 
 | Number | Title | Status | Date |
 |--------|-------|--------|------|
-| [0000](0000-TEMPLATE.md) | Template | Accepted | 2024-07-30 |
+| [0000](0000-TEMPLATE.md) | Template | Accepted | 2026-12-23 |
 
 *No ADRs have been created yet. Add them as architectural decisions are made.*
 
@@ -55,4 +55,4 @@ cp docs/adr/0000-TEMPLATE.md docs/adr/0001-my-decision.md
 
 ---
 
-*Last Updated: July 2024*
+*Last Updated: December 2026*
